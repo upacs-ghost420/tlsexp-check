@@ -1,0 +1,6 @@
+[project]
+name = "tlsexp-check"
+version = "0.1.0"
+description = "Check certificate expiry for a host list and fail below a threshold."
+authors = [{ name = "Haruto Ng" }]
+requires-python = ">=3.10"
